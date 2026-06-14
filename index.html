@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Adam & Ève, une exploration visuelle et symbolique du récit des origines."
+    />
+    <title>Adam & Ève — Au commencement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+        <span>A</span>
+        <span class="brand-fruit"></span>
+        <span>È</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation">
+        <span></span><span></span>
+        <span class="sr-only">Ouvrir le menu</span>
+      </button>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="#recit">Le récit</a>
+        <a href="#symboles">Les symboles</a>
+        <a href="#heritage">L’héritage</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-copy">
+          <p class="eyebrow">Genèse · Chapitres 2–3</p>
+          <h1>
+            <span>Adam</span>
+            <span class="ampersand">&</span>
+            <span>Ève</span>
+          </h1>
+          <p class="hero-intro">
+            Un jardin. Un choix. Le premier récit de notre humanité.
+          </p>
+          <a class="round-link" href="#recit">
+            <span>Entrer<br />dans le récit</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v16m-6-6 6 6 6-6" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-art" aria-label="Interprétation graphique du jardin d'Éden">
+          <div class="sun"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="fruit">
+            <div class="fruit-shine"></div>
+            <svg class="leaf" viewBox="0 0 160 95" aria-hidden="true">
+              <path d="M8 79C35 12 94-2 151 12 120 65 74 93 8 79Z" />
+              <path d="M12 77C57 58 94 38 145 15" />
+            </svg>
+          </div>
+          <svg class="garden-line" viewBox="0 0 760 760" aria-hidden="true">
+            <path d="M64 690C118 575 80 470 172 374c78-82 80-165 39-288" />
+            <path d="M690 700c-62-98-9-181-92-275-76-85-52-218 1-327" />
+            <path d="M108 515c45-35 83-39 122-15-21 38-62 48-122 15Z" />
+            <path d="M628 450c-44-30-84-29-120 1 27 35 69 39 120-1Z" />
+            <path d="M145 291c35-22 69-18 101 11-28 27-62 24-101-11Z" />
+            <path d="M585 255c-35-27-71-28-108-3 25 34 61 35 108 3Z" />
+          </svg>
+          <p class="art-caption">Le fruit comme seuil<br />entre innocence et conscience</p>
+        </div>
+        <p class="vertical-note">Une histoire vieille comme le monde</p>
+      </section>
+
+      <section class="story section-pad" id="recit">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Le récit fondateur</p>
+          <h2>Quatre mouvements,<br /><em>une métamorphose.</em></h2>
+          <p>
+            Au-delà d’une histoire de commencement, le texte interroge la liberté, le désir
+            de savoir et la naissance de la responsabilité.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card reveal">
+            <div class="card-number">I</div>
+            <div class="card-orb orb-earth"></div>
+            <p class="card-kicker">La matière</p>
+            <h3>Façonné de poussière</h3>
+            <p>Adam naît de la terre et reçoit le souffle. Son nom porte déjà la trace du sol.</p>
+          </article>
+          <article class="story-card reveal">
+            <div class="card-number">II</div>
+            <div class="card-orb orb-pair"><i></i><b></b></div>
+            <p class="card-kicker">La rencontre</p>
+            <h3>Face à face</h3>
+            <p>Ève apparaît comme une présence qui répond, semblable et pourtant singulière.</p>
+          </article>
+          <article class="story-card reveal">
+            <div class="card-number">III</div>
+            <div class="card-orb orb-red"></div>
+            <p class="card-kicker">Le désir</p>
+            <h3>Le fruit du choix</h3>
+            <p>L’interdit ouvre un espace de liberté. Le geste rend impossible tout retour.</p>
+          </article>
+          <article class="story-card reveal">
+            <div class="card-number">IV</div>
+            <div class="card-orb orb-dawn"></div>
+            <p class="card-kicker">Le dehors</p>
+            <h3>Quitter le jardin</h3>
+            <p>À l’est d’Éden commence le monde humain : fragile, conscient et à construire.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-break" aria-label="Citation">
+        <div class="quote-symbol">“</div>
+        <blockquote class="reveal">
+          <p>Leurs yeux à tous deux s’ouvrirent.</p>
+          <cite>Genèse 3:7</cite>
+        </blockquote>
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </section>
+
+      <section class="symbols section-pad" id="symboles">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Lire entre les lignes</p>
+          <h2>Un jardin de <em>symboles.</em></h2>
+        </div>
+        <div class="symbol-list">
+          <article class="symbol-row reveal">
+            <p class="symbol-index">01</p>
+            <h3>L’arbre</h3>
+            <p>Il relie la terre au ciel et place la connaissance au centre du jardin.</p>
+            <span class="symbol-mark tree-mark"></span>
+          </article>
+          <article class="symbol-row reveal">
+            <p class="symbol-index">02</p>
+            <h3>Le fruit</h3>
+            <p>Jamais nommé dans le texte, il devient la forme visible du désir et du choix.</p>
+            <span class="symbol-mark fruit-mark"></span>
+          </article>
+          <article class="symbol-row reveal">
+            <p class="symbol-index">03</p>
+            <h3>Le serpent</h3>
+            <p>Voix de l’ambiguïté, il transforme une limite en question et la question en acte.</p>
+            <span class="symbol-mark snake-mark"></span>
+          </article>
+          <article class="symbol-row reveal">
+            <p class="symbol-index">04</p>
+            <h3>Le jardin</h3>
+            <p>Lieu d’harmonie autant que lieu clos, Éden est ce que l’on perd en grandissant.</p>
+            <span class="symbol-mark garden-mark"></span>
+          </article>
+        </div>
+      </section>
+
+      <section class="legacy section-pad" id="heritage">
+        <div class="legacy-copy reveal">
+          <p class="eyebrow">L’héritage</p>
+          <h2>Une histoire qui continue de <em>nous regarder.</em></h2>
+          <p>
+            De la fresque à la psychanalyse, de la poésie au cinéma, Adam et Ève n’ont jamais
+            cessé d’être réinventés. Chaque époque les convoque pour parler de ce qui la trouble :
+            le corps, la liberté, l’égalité, la faute ou le désir.
+          </p>
+          <a class="text-link" href="#accueil">Revenir au commencement <span>↑</span></a>
+        </div>
+        <div class="legacy-art reveal" aria-hidden="true">
+          <span class="portal portal-one"></span>
+          <span class="portal portal-two"></span>
+          <span class="portal portal-three"></span>
+          <span class="horizon"></span>
+          <span class="figure figure-one"></span>
+          <span class="figure figure-two"></span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#accueil"><span>A</span><span class="brand-fruit"></span><span>È</span></a>
+      <p>Une lecture visuelle du récit des origines.</p>
+      <p>Conçu avec curiosité · 2026</p>
+    </footer>
+  </body>
+</html>
